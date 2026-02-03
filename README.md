@@ -1,11 +1,16 @@
+# SpotPay UI
 
-  # Global Neobank App
+A fun revamp of the SpotPay website landing page.
 
-  This is a code bundle for Global Neobank App. The original project is available at https://www.figma.com/design/ZfgFClVLrmqpRI8c9b8pBW/Global-Neobank-App.
+## About
 
-  ## Running the code
+This is a personal project where I redesigned the SpotPay landing page just for fun! Built with React, TypeScript, Vite, and Tailwind CSS.
 
-  Run `npm i` to install the dependencies.
+## Getting Started
 
-  Run `npm run dev` to start the development server.
-  
+```bash
+npm install
+npm run dev
+```
+
+That's it! Open your browser and check it out.
